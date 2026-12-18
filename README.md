@@ -3,7 +3,7 @@
 Code for the paper
 
 > Bircoci, C.-A., Pop Silaghi, M. I. *Linear and Bayesian Models for Day-Ahead Electricity Price
-> Forecasting: Evidence from Twelve European Markets.* TODO: journal, year, DOI.
+> Forecasting: Evidence from Twelve European Markets.
 
 The paper applies the models of Gianfreda, Ravazzolo and Rossini (2020, *International Journal of
 Forecasting* 36, 974-986) to twelve bidding zones: RO, HU, BG, CZ, SK, SI, AT, LT, GR, PL, HR, EE.
@@ -20,8 +20,6 @@ Forecasting* 36, 974-986) to twelve bidding zones: RO, HU, BG, CZ, SK, SI, AT, L
 ## Requirements
 
 Python 3 and the packages in `requirements.txt` (`pip install -r requirements.txt`).
-
-TODO: Python and package versions used for the results in the paper.
 
 ## Data
 
@@ -44,8 +42,6 @@ Input files, in the folder of the scripts:
 Each data file has one row per delivery day and 24 columns per hourly variable (`p_h00` ... `p_h23`,
 `load_h..`, `wind_h..`, `solar_h..`), hours in CET/CEST. The fuel prices are lagged by two days
 (columns ending in `_d2`).
-
-TODO: state which data files are included in the repository and how to obtain the others.
 
 `download_data.py` needs an ENTSO-E API token. The token is personal and free: register on the
 ENTSO-E Transparency Platform, request API access, generate the token in the account settings and
@@ -81,7 +77,7 @@ python run_forecasts.py --test
 python tables_figures.py --test
 ```
 
-Random seeds are fixed. TODO: running time and hardware.
+Random seeds are fixed.
 
 | Option | Meaning |
 |---|---|
@@ -150,9 +146,5 @@ Identifiers, options, folders and column names are in Romanian.
 
 Model groups in the output files: `principal` (main), `Minnesota (nota 11)`, `Laguri exogene (nota 10)`
 (lags of the exogenous variables), `Trend (nota 9)`, `Subseturi combustibili (nota 17)` (subsets of
-fuels), `Sensibilitate lambda` (prior tightness). The notes refer to the footnotes of Gianfreda,
-Ravazzolo and Rossini (2020).
+fuels), `Sensibilitate lambda` (prior tightness).
 
-## Licence and citation
-
-TODO
